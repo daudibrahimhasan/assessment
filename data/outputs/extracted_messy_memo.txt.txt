@@ -1,0 +1,43 @@
+INTERNAL MEMORANDUM — PRIVILEGED AND CONFIDENTIAL
+
+TO: Louis Litt, Senior Partner
+FROM: Donna Paulsen, COO
+DATE: 05/10/2026
+RE: Hardman Holdings — Outstanding Obligations from 1994 Merger
+
+Louis,
+
+I pulled the old f1les from the Hardman-PSL merger and things are a mess. The records were stored off-site in a warehouse in Queens and the b0xes [OCR?] got water damage at some point, so parts of the scanned d0cuments [OCR?] are barely legible.
+
+Here's what I could piece t0gether [OCR?]:
+
+1. FINANCIAL OBLIGATIONS
+ - Section 4.2 of the merger agr33ment references an outstanding payment of $5,000,000 to a third party, but the recipient's name is partially illegible. It looks like "F_rstman Capital" or possibly "Forstman Capital LLC."
+ - A second paym3nt of $750,000 was due by December 31, 1995, but I can't find any r3cord that it was ever made.
+ - The curr3ncy and payment terms are specified on p.14 of the original agreement but that page is mostly unreadable.
+
+2. P4RTIES INVOLVED
+ - Daniel Hardman (then-Managing Partner)
+ - Charles Forstman (external investor — unclear capacity)
+ - An entity referred to only as "The Trust" in several doc§ — possibly a Hardman family trust?
+ - Jessica Pearson is referenced as a signatory on the 1994 amendment but her signature block is smudged.
+
+3. KEY DATES (approximate — some are hard to r3ad)
+ - Original merger: March 15, 1994
+ - Amendment signed: Novemb3r 22, 1994
+ - Payment due date: December 31, 1995
+ - Hardman's departure: S0metime [OCR?] in early 2008 (exact date unclear from these records)
+
+4. OPEN ISSUES
+ - Was the $5M payment ever made? No cancelled checks or wire confirmations in the file.
+ - Who or what is "The Trust"? Nothing in our current entity database.
+ - The non-compete clause on p.8 appears to have been crossed out by hand but it's not clear if both parties initialed the change.
+ - There's a handwritten note in the margin of p.12 that I c4n't make out at all.
+
+I think we need to pull the originals from storage and have someone go through them page by page. The scans are not good enough for anything defin1tive.
+
+Let me know how you want to handle this. Harvey should probably be looped in given the Forstman connection.
+
+— Donna
+
+[OCR?] Likely errors in footer: "Pr0perty [OCR?] of Pears0n [OCR?] Specter Litt LLP — D0 [OCR?] Not Distribute"

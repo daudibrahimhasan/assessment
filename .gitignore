@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+data/vectors/
+data/preferences.json
+.env
+*.egg-info/
+dist/
+build/

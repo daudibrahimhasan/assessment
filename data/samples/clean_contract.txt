@@ -1,0 +1,44 @@
+VENDOR SERVICES AGREEMENT
+Contract No. PSL-2026-0447
+
+This Vendor Services Agreement ("Agreement") is entered into as of May 1, 2026 (the "Effective Date"), by and between:
+
+1. Pearson Specter Litt LLP, a law firm organized under the laws of the State of New York, with offices at 601 East 53rd Street, New York, NY 10022 (the "Client"); and
+
+2. Meridian Legal Research Services Inc., a corporation organized under the laws of the State of Delaware, with its principal office at 400 Market Street, Suite 300, Philadelphia, PA 19106 (the "Vendor").
+
+RECITALS
+
+WHEREAS, the Client requires supplemental legal research and document review services in connection with ongoing litigation matters; and
+
+WHEREAS, the Vendor has the expertise and capacity to provide such services;
+
+NOW, THEREFORE, in consideration of the mutual promises set forth herein, the parties agree as follows:
+
+SECTION 1 — SCOPE OF SERVICES
+The Vendor shall provide up to forty (40) hours per week of legal research, case law analysis, and document review services, as directed by the Client's supervising attorneys. Specific assignments will be communicated via the Client's internal case management system.
+
+SECTION 2 — COMPENSATION
+2.1  The Client shall pay the Vendor a flat monthly fee of $12,500.00 (Twelve Thousand Five Hundred Dollars), payable within thirty (30) days of receipt of invoice.
+2.2  Additional hours beyond the 40-hour weekly cap shall be billed at $85.00 per hour, subject to prior written approval by the Client.
+2.3  The Vendor shall submit itemized monthly invoices detailing hours worked, tasks performed, and associated case references.
+
+SECTION 3 — TERM AND TERMINATION
+3.1  This Agreement shall commence on June 1, 2026, and continue for an initial term of twelve (12) months, unless terminated earlier in accordance with this Section.
+3.2  Either party may terminate this Agreement with sixty (60) days' written notice.
+3.3  The Client may terminate immediately for cause, including but not limited to breach of confidentiality obligations.
+
+SECTION 4 — CONFIDENTIALITY
+The Vendor acknowledges that all information, documents, and materials provided by the Client are privileged and confidential. The Vendor shall not disclose, copy, or distribute any such materials to any third party without the express written consent of the Client. This obligation survives termination of this Agreement.
+
+SECTION 5 — GOVERNING LAW
+This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without regard to conflict of laws principles.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+_____________________________          _____________________________
+Harvey Specter                         James Chen
+Managing Partner                       President
+Pearson Specter Litt LLP               Meridian Legal Research Services Inc.
+
+Date: May 1, 2026                      Date: May 1, 2026

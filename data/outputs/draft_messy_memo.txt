@@ -1,0 +1,49 @@
+CASE FACT SUMMARY
+========================================
+
+APPLIED PREFERENCES:
+  (none — first draft)
+
+1. PARTIES
+   - Louis Litt — Senior Partner, recipient of memo [Source: messy_memo.txt, p.1]
+   - Donna Paulsen — COO, author of memo [Source: messy_memo.txt, p.1]
+   - Daniel Hardman — then-Managing Partner at time of 1994 merger [Source: messy_memo.txt, p.1]
+   - Charles Forstman — External investor, unclear capacity [Source: messy_memo.txt, p.1]
+   - Jessica Pearson — Referenced as signatory on 1994 amendment [Source: messy_memo.txt, p.1]
+   - "The Trust" — Unidentified entity, possibly Hardman family trust [Source: messy_memo.txt, p.1]
+   - "F_rstman Capital" or "Forstman Capital LLC" [OCR?] — Payment recipient, name partially illegible [Source: messy_memo.txt, p.1]
+
+2. KEY FACTS
+   - Merger agreement Section 4.2 references an outstanding $5,000,000 payment to a third party whose name is partially illegible [Source: messy_memo.txt, p.1]
+   - A second payment of $750,000 was due by December 31, 1995 — no record of payment found [Source: messy_memo.txt, p.1]
+   - Payment terms on p.14 of original agreement are mostly unreadable [ILLEGIBLE SECTION — manual review required] [Source: messy_memo.txt, p.1]
+   - Non-compete clause on p.8 appears crossed out by hand; unclear if both parties initialed [Source: messy_memo.txt, p.1]
+   - Handwritten note on p.12 is completely illegible [ILLEGIBLE SECTION — manual review required] [Source: messy_memo.txt, p.1]
+   - Original records sustained water damage in off-site storage (Queens warehouse) [Source: messy_memo.txt, p.1]
+
+3. CRITICAL DATES
+   - March 15, 1994 — Original merger date [Source: messy_memo.txt, p.1]
+   - November 22, 1994 [OCR?] — Amendment signed (original text reads "Novemb3r") [Source: messy_memo.txt, p.1]
+   - December 31, 1995 — Payment due date for $750,000 obligation [Source: messy_memo.txt, p.1]
+   - Early 2008 (approximate) — Hardman's departure from firm [Source: messy_memo.txt, p.1]
+   - 05/10/2026 — Date of this memo [Source: messy_memo.txt, p.1]
+
+4. OPEN QUESTIONS
+   - Was the $5,000,000 payment to Forstman Capital (or related entity) ever made? No payment records found. [Source: messy_memo.txt, p.1]
+   - What is "The Trust"? No matching entity in current firm database. [Source: messy_memo.txt, p.1]
+   - Was the non-compete clause on p.8 formally voided? Handwritten changes without clear initials. [Source: messy_memo.txt, p.1]
+   - What does the handwritten note on p.12 say? Completely illegible in scans. [Source: messy_memo.txt, p.1]
+   - Multiple OCR artifacts suggest the scanned documents need manual verification. [Source: messy_memo.txt, p.1]
+
+5. SUPPORTING EVIDENCE
+   "Section 4.2 of the merger agr33ment [OCR?] references an outstanding payment of $5,000,000 to a third party, but the recipient's name is partially illegible."
+   — [Source: messy_memo.txt, p.1]
+
+   "A second paym3nt [OCR?] of $750,000 was due by December 31, 1995, but I can't find any r3cord [OCR?] that it was ever made."
+   — [Source: messy_memo.txt, p.1]
+
+   "Jessica Pearson is referenced as a signatory on the 1994 amendment but her signature block is smudged."
+   — [Source: messy_memo.txt, p.1]
+
+   "The non-compete clause on p.8 appears to have been crossed out by hand but it's not clear if both parties initialed the change."
+   — [Source: messy_memo.txt, p.1]

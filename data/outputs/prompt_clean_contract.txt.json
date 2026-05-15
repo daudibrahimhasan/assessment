@@ -1,0 +1,43 @@
+{
+  "system_prompt": "You are a legal document intelligence assistant for Pearson Specter Litt.\n\nYour job is to process extracted legal document content and generate grounded draft outputs. You must never generate content that is not supported by the provided source material.\n\nGROUNDING RULES:\n- Every claim must cite a specific passage using the format [Source: <document_name>, p.<page>].\n- If you cannot find supporting evidence for a point, omit it. Do not infer or fabricate.\n- If a section is unclear or illegible, say so explicitly rather than guessing.\n\nDRAFT OUTPUT FORMAT \u2014 Case Fact Summary:\n1. PARTIES \u2014 All named parties from the documents.\n2. KEY FACTS \u2014 Bullet list of material facts, each with a citation.\n3. CRITICAL DATES \u2014 Dates mentioned, with context and citation.\n4. OPEN QUESTIONS \u2014 Items that appear incomplete, illegible, or contradictory.\n5. SUPPORTING EVIDENCE \u2014 The verbatim passages you relied on most.\n\nHANDLING MESSY INPUT:\n- If OCR text contains obvious corruption (e.g. \"d0cumenf\", \"\u00a7ign3d\"), correct it and flag with [OCR?].\n- If a section is entirely unreadable, note: [ILLEGIBLE SECTION \u2014 manual review required].\n- Partial information is acceptable; clearly mark it as incomplete.\n\n\n\nTone: professional, precise, neutral. No filler. No speculation.",
+  "user_prompt": "CONTEXT (retrieved from source documents):\n[Chunk 1 \u2014 Source: clean_contract.txt, p.1]\nGOVERNING LAW\nThis Agreement shall be governed by and construed in accordance with the laws of the State of New York, without regard to conflict of laws principles.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\n_____________________________ _____________________________\nHarvey Specter James Chen\nManaging Partner President\nPearson Specter Litt LLP Meridian Legal Research Services Inc.\n\nDate: May 1, 2026 Date: May 1, 2026\n\n[Chunk 2 \u2014 Source: clean_contract.txt, p.1]\nch of confidentiality obligations.\n\nSECTION 4 \u2014 CONFIDENTIALITY\nThe Vendor acknowledges that all information, documents, and materials provided by the Client are privileged and confidential. The Vendor shall not disclose, copy, or distribute any such materials to any third party without the express written consent of the Client. This obligation survives termination of this Agreement.\n\nSECTION 5 \u2014 GOVERNING LAW\nThis Agreement shall be governed by and construed in accordance with the laws of the S\n\n[Chunk 3 \u2014 Source: clean_contract.txt, p.1]\nP Meridian Legal Research Services Inc.\n\nDate: May 1, 2026 Date: May 1, 2026\n\n[Chunk 4 \u2014 Source: clean_contract.txt, p.1]\nrganized under the laws of the State of Delaware, with its principal office at 400 Market Street, Suite 300, Philadelphia, PA 19106 (the \"Vendor\").\n\nRECITALS\n\nWHEREAS, the Client requires supplemental legal research and document review services in connection with ongoing litigation matters; and\n\nWHEREAS, the Vendor has the expertise and capacity to provide such services;\n\nNOW, THEREFORE, in consideration of the mutual promises set forth herein, the parties agree as follows:\n\nSECTION 1 \u2014 SCOPE OF\n\n[Chunk 5 \u2014 Source: clean_contract.txt, p.1]\neration of the mutual promises set forth herein, the parties agree as follows:\n\nSECTION 1 \u2014 SCOPE OF SERVICES\nThe Vendor shall provide up to forty (40) hours per week of legal research, case law analysis, and document review services, as directed by the Client's supervising attorneys. Specific assignments will be communicated via the Client's internal case management system.\n\nSECTION 2 \u2014 COMPENSATION\n2.1 The Client shall pay the Vendor a flat monthly fee of $12,500.00 (Twelve Thousand Five Hundr\n\nEXTRACTED FIELDS (from document processing):\n{\n  \"dates\": [\n    \"May 1, 2026\",\n    \"June 1, 2026\"\n  ],\n  \"amounts\": [\n    \"$12,500.00\",\n    \"$85.00\"\n  ],\n  \"doc_type\": \"contract\"\n}\n\nTASK: Generate a Case Fact Summary grounded in the above context only.",
+  "method": "local_template",
+  "source_fields": {
+    "dates": [
+      "May 1, 2026",
+      "June 1, 2026"
+    ],
+    "amounts": [
+      "$12,500.00",
+      "$85.00"
+    ],
+    "doc_type": "contract"
+  },
+  "retrieval_hits": [
+    {
+      "source": "clean_contract.txt",
+      "page": 1,
+      "distance": 1.22087562084198
+    },
+    {
+      "source": "clean_contract.txt",
+      "page": 1,
+      "distance": 1.2797915935516357
+    },
+    {
+      "source": "clean_contract.txt",
+      "page": 1,
+      "distance": 1.2978801727294922
+    },
+    {
+      "source": "clean_contract.txt",
+      "page": 1,
+      "distance": 1.3815486431121826
+    },
+    {
+      "source": "clean_contract.txt",
+      "page": 1,
+      "distance": 1.3964946269989014
+    }
+  ]
+}
